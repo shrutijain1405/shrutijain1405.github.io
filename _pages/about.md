@@ -29,7 +29,7 @@ I also worked on real-time sleep staging using Interbeat Interval (IBI) of Heart
 
 During my undergraduate study, I was a part of the [Spider R&D Club](https://spider.nitt.edu/) as a Machine Learning Researcher. My role involved contributing to interdisciplinary projects, organizing knowledge-sharing sessions and mentoring juniors.
  -->
-I’m a master’s student in Computer Vision at Carnegie Mellon University. My work focuses on scene understanding, tracking and re-identification, adapting vision and vision-language models, and optimizing prompts for visual grounding and reasoning.
+I’m a master’s student in Computer Vision at Carnegie Mellon University. My work bridges computer vision and multimodal AI, advancing how machines understand the visual world and turning research ideas into systems that work beyond the lab.
 
 At CMU’s AIRLab, I’m developing methods for casualty re-identification across aerial thermal and ground near-infrared video, alongside multimodal VLM adaptation for casualty assessment. At Flowstate AI, I built and shipped a video system combining subject grounding, tracking, trajectory verification, and automated reframing.
 
