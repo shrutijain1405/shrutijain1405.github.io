@@ -11,7 +11,7 @@ category: Projects
 
 [Project Website](https://mscvprojects.ri.cmu.edu/2026teamf21/)
 
-[Poster](https://drive.google.com/file/d/1B4ta0mYtSjabW7_4Pv8o20r-UGhR_sjz/view)
+[Poster]({{ '/assets/pdf/darpa-triage-poster.pdf' | relative_url }})
 
 ---
 
