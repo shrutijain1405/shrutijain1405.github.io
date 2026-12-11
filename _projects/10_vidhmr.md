@@ -29,8 +29,6 @@ failure_cases:
     id: 18_5Y5mM1Qj4DK2fZfmR_svV6BOQqW4jz
 ---
 
-**Carnegie Mellon University** · Sambhav Rohatgi, Nikita Malik, and Shruti Jain
-
 [Result Videos](#result-videos) · [Full Results Folder](https://drive.google.com/drive/folders/1zgSLNIZbUzg6QyC0F58OWqauiWvUd5fb)
 
 {% include figure.html path="assets/img/projects/vidhmr.png" title="vidHMR architecture: a LoRA-adapted Wan 2.2 video encoder and mask-conditioned person decoder recover SMPL meshes across a video window" class="img-fluid rounded z-depth-1" %}
