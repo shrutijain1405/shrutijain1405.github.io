@@ -52,11 +52,7 @@ With approximately **0.75 million training images**, compared with approximately
 | 3DPW validation | **49.1 / 36.0 mm** | **49.1 / 32.6 mm** |
 | 3DPW test | 63.5 / 42.0 mm | 54.3 / 36.4 mm |
 
-Both methods are evaluated on the same frames and 12 shared body joints. MPJPE measures joint-position error; PA-MPJPE measures it after rigid alignment with scale. The checkpoint was selected on validation, so the held-out test results are shown separately. This comparison uses ground-truth camera intrinsics, a person mask for vidHMR, and a bounding-box prompt for SAM 3D Body.
-
 ### Result videos
-
-Examples span everyday motion, dancing, sports, and close human interaction. Play the videos below or open them directly in Drive.
 
 <div class="row">
   {% for video in page.results %}
