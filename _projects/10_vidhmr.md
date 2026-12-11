@@ -33,15 +33,7 @@ failure_cases:
 
 {% include figure.html path="assets/img/projects/vidhmr.png" title="vidHMR architecture: a LoRA-adapted Wan 2.2 video encoder and mask-conditioned person decoder recover SMPL meshes across a video window" class="img-fluid rounded z-depth-1" %}
 
-### From video generation to 3D perception
-
-**vidHMR repurposes a pretrained video diffusion model for human mesh recovery.** We adapt the Wan 2.2 diffusion transformer with LoRA to turn its learned motion and occlusion priors into features for reconstructing people in 3D. Given a video and a mask identifying a person in one frame, the model predicts their body pose, shape, and position throughout the clip in a feedforward pass, without iterative denoising.
-
-### How it works
-
-- **Shared video encoding:** A frozen VAE encodes an 81-frame window, followed by a single pass through the first 16 Wan 2.2 transformer blocks with trainable LoRA adapters. These video features are computed once and reused across people.
-- **Person-conditioned reconstruction:** A lightweight decoder combines the prompt mask, camera-ray information, and video features through cross-attention and temporal self-attention. It predicts SMPL meshes for each frame, with geometric refinement of the person's camera-space position.
-- **Synthetic-to-real training:** We first train on BEDLAM, then fine-tune on 3DPW and Harmony4D with synthetic-data replay. Adapting the backbone and following this training curriculum were key to generalization beyond the training videos.
+**vidHMR repurposes a pretrained video diffusion model for human mesh recovery**, adapting Wan 2.2 with LoRA to reuse its learned motion and occlusion priors in a single feedforward pass without iterative denoising. A frozen VAE and the first 16 transformer blocks encode an 81-frame video window once, sharing features across people. Given a mask identifying a person in one frame, a lightweight decoder combines these features with camera-ray information through cross-attention and temporal self-attention to predict per-frame SMPL body pose, shape, and position, followed by geometric refinement of camera-space placement. Training on synthetic BEDLAM videos and then fine-tuning on 3DPW and Harmony4D with synthetic-data replay helps the model generalize to real-world footage.
 
 ### Quantitative results
 
